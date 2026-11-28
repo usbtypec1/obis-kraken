@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+
+# IDE
+.idea/
+
+# Data (large, regenerable)
+dataset/
+captchas/
+synth/out_*/
+train/*.npz
+train/labels.tsv
+train/*.txt
+
+# Go
+*.test
+*.out
+
+# macOS
+.DS_Store
